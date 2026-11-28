@@ -1,15 +1,12 @@
-## UptimeIO
+Uptime monitoring for websites, APIs, servers, DNS and cron jobs. Failures are confirmed from other locations before anyone gets paged.
 
-UptimeIO monitors websites, APIs, servers, DNS records and cron jobs. When a check fails, the failure is confirmed from other locations before you are alerted.
+- HTTP, keyword, ping, TCP, DNS and heartbeat monitors
+- Alerts to email, Slack, Telegram, Pushover and signed webhooks
+- Public status pages
+- Free plan: 50 monitors, 5-minute checks
 
-Every plan includes HTTP/HTTPS, keyword, ping, TCP port, DNS and heartbeat monitors, alerts by email, Slack, Telegram, Pushover and signed webhooks, and public status pages. The Free plan covers 50 monitors at 5-minute checks.
+**Repos**
 
-### Repositories
+- [heartbeat-action](https://github.com/UptimeIO/heartbeat-action): ping a heartbeat monitor from GitHub Actions
 
-- [heartbeat-action](https://github.com/UptimeIO/heartbeat-action): a GitHub Action that sends heartbeat pings from your workflows, so a scheduled workflow that stops or fails raises an alert.
-
-### Links
-
-- Website: https://uptimeio.com/
-- Documentation: https://docs.uptimeio.com/
-- Pricing: https://uptimeio.com/pricing
+[uptimeio.com](https://uptimeio.com/) · [docs](https://docs.uptimeio.com/) · [pricing](https://uptimeio.com/pricing)
